@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="logo_description">広告をブロック、またはブロックを解除</string>
+    <string name="status_label">状態：</string>
+    <string name="blocked_message">広告をブロック中</string>
+    <string name="unblocked_message">広告をブロックしていません</string>
+    <string name="blocked_hint">タップしてブロックを解除</string>
+    <string name="unblocked_hint">タップしてブロック</string>
+    <string name="help_label">ヘルプ</string>
+    <string name="about_label">このアプリについて</string>
+    <string name="mode_summary">ブロックのモードを選ぶところから始めて、数ステップで広告をブロックできます：</string>
+    <string name="mode_details">
+        <![CDATA[<b>高速</b>モードは標準のフィルタールールを使います。<br><br><b>さらに高速</b>（ベータ版）は、バックグラウンドで通信量を少し使ってウェブを巡回し、フィルターする広告をさらに見つけます。<br><br>モードは<b>このアプリについて</b>からいつでも切り替えられます。先に<a href="https://adblockfast.com/license">利用規約の全文</a>と<a href="https://www.iubenda.com/privacy-policy/216992">プライバシーポリシー</a>を読むこともできます。]]>
+    </string>
+    <string name="settings_summary">Samsung Internet で広告をブロックするには：</string>
+    <string name="settings_details">
+        <![CDATA[ホーム画面から <b>インターネット</b> > ☰ > <b>広告ブロッカー</b> を開き、<b>Adblock Fast</b> をオンにします。<br><br>ブロックを解除するには、このアプリに戻って Adblock Fast のロゴをタップします。]]>
+    </string>
+    <string name="install_summary">Adblock Fast には Samsung Internet 4.0 以降が必要ですが、インストールされていないようです。</string>
+    <string name="install_details">
+        <![CDATA[<a href="https://play.google.com/store/apps/details?id=com.sec.android.app.sbrowser">Samsung Internet ブラウザー</a>の最新版をインストールするか、最新版に更新してから、このアプリに戻ってください。広告をブロックする手順をご案内します。]]>
+    </string>
+    <string name="notifications_request">
+        <![CDATA[新しい種類の広告をブロックするには、Adblock Fast も最新の状態に保つ必要があります。<br><br>重要なアップデートが出たら、すぐに通知を受け取りますか<i>？</i>（通知はまれです）]]>
+    </string>
+    <string name="sync_preview">まもなく Adblock Fast が、フィルターする最新の広告ドメインを取得します…</string>
+    <string name="tagline"><![CDATA[世界最速の広告ブロッカー<i>！</i>]]></string>
+    <string name="mode_label">モード：</string>
+    <string name="default_link"><![CDATA[<font color="#de0421"><u>高速</u></font>]]></string>
+    <string name="upgrade_link"><![CDATA[<font color="#de0421"><u>さらに高速</u></font>]]></string>
+    <string name="upgrade_note">（バックグラウンドで動作）</string>
+    <string name="mode_separator">\u0020·\u0020</string>
+    <string name="install_override">
+        <![CDATA[Samsung Internet 4.0 以降をお使いの場合は、<font color="#de0421"><u>このダイアログを今後表示しない</u></font>を押して設定を完了してください。]]>
+    </string>
+    <string name="contact_info">
+        <![CDATA[ご質問やご意見は、<a href="https://www.facebook.com/adblockfast">Facebook</a> か <a href="https://x.com/adblockfast">X</a> で私たちをフォローして、メッセージをお送りください。]]>
+    </string>
+    <string name="copyright_notice">
+        <![CDATA[© Rocketship &lt;<a href="https://www.facebook.com/rocketship">Facebook</a> · <a href="https://x.com/rocketship">X</a> · <a href="https://adblockfast.com/license">利用規約</a> · <a href="https://www.iubenda.com/privacy-policy/216992">プライバシー</a>&gt;]]>
+    </string>
+    <string name="continue_label">完了</string>
+    <string name="dismiss_label">閉じる</string>
+    <string name="default_label">高速</string>
+    <string name="upgrade_label">さらに高速</string>
+    <string name="accept_label">はい</string>
+    <string name="decline_label">今はしない</string>
+    <string name="foreground_title">さらに高速なブロック（ベータ版）</string>
+    <string name="foreground_text">Adblock Fast が、フィルターする新しい広告ドメインを探しています。</string>
+</resources>
